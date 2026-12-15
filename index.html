@@ -2344,7 +2344,7 @@ if(state.cls)document.getElementById('cls').value=state.cls;
 updEnter();refreshScrx();selectSlot();refreshPageBar();refreshFinishLabel();
 (DATA.introGuides||[]).forEach((g,i)=>{const b=document.getElementById('ipb'+(i+1));if(b&&g)b.style.display='inline-flex';});
 // gate: returning students (already claimed an identity) resume straight to their workspace; first-timers see the brief
-if(state.entered&&state.grp&&state.tm)showScreen(null);else showScreen('scr-overview');
+showScreen('scr-overview'); // DEMO COPY: every visit starts on intro page 1 (returning visitors skip with "✕ My workspace")
 // column guidance popover (Sheet-4 help) on header ⓘ hover
 const _hp=document.getElementById('helppop');
 document.addEventListener('mouseover',e=>{const c=e.target.closest('.ci,.jmtab');if(!c)return;_hp.textContent=c.dataset.h;_hp.style.display='block';
